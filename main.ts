@@ -25,7 +25,6 @@ const shotsSrc = join(repoRoot, 'screenshots');
 if (!existsSync(appSrc)) throw new Error('app/ is missing from the repository');
 if (!existsSync(shotsSrc)) throw new Error('screenshots/ is missing from the repository');
 
-rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });
 copyTree(appSrc, join(outDir, 'app'));
 copyTree(shotsSrc, join(outDir, 'screenshots'));
