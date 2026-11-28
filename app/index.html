@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RumahKas — Anggaran Rumah Tangga Keluarga Mahendra</title>
+<meta name="description" content="RumahKas: dasbor anggaran rumah tangga — pemasukan, belanja per kategori, alokasi 50/30/20, pencatatan transaksi, dan target tabungan. Semua angka dihitung langsung di peramban, tanpa jaringan.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">Rumah<span>Kas</span></a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#/" data-nav="dashboard">Dasbor</a>
+      <a href="#/anggaran" data-nav="anggaran">Anggaran</a>
+      <a href="#/transaksi" data-nav="transaksi">Transaksi</a>
+      <a href="#/tujuan" data-nav="tujuan">Tujuan</a>
+      <a href="#/laporan" data-nav="laporan">Laporan</a>
+      <a href="#/panduan" data-nav="panduan">Panduan</a>
+    </nav>
+    <div class="topbar-side"><span class="pill" id="month-pill">November 2026</span></div>
+  </div>
+</header>
+<main id="view" class="wrap"></main>
+<footer class="foot wrap">
+  <p><strong>RumahKas</strong> — anggaran rumah tangga yang dihitung di peramban Anda. Data contoh tersimpan lokal (localStorage) dan tidak pernah dikirim ke mana pun. Angka acuan resmi tercantum beserta sumber dan tahunnya di halaman <a href="#/panduan">Panduan</a>.</p>
+  <p class="muted">Dibuat untuk keluarga Indonesia: 4 jiwa, Jakarta Timur. Aturan alokasi 50/30/20 mengikuti Warren &amp; Tyagi, <em>All Your Worth</em> (2005).</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
